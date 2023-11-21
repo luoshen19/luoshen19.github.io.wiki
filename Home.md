@@ -8,5 +8,8 @@
 
 ### 思路来源
 
-洛琪希图书馆(站点说明不允许外链)
-[塞壬唱片](https://monster-siren.hypergryph.com/)
+- 洛琪希图书馆(站点说明不允许外链)
+- [塞壬唱片](https://monster-siren.hypergryph.com/)
+- mikumiku ooeeoo MV
+
+  ![mikumikuooeeoo](https://raw.githubusercontent.com/luoshen19/luoshen19.github.io/docs/image/mikumikuooeeoo.png)
