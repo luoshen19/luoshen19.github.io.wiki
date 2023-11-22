@@ -1,0 +1,1 @@
+**Death is the reward for completing the game of life.**
