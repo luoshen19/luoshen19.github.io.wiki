@@ -12,5 +12,4 @@
 - [塞壬唱片](https://monster-siren.hypergryph.com/)
 - mikumiku ooeeoo MV
 
-  ![mikumikuooeeoo](https://raw.githubusercontent.com/luoshen19/luoshen19.github.io/docs/image/mikumikuooeeoo.png)
-![](https://github.com/luoshen19/luoshen19.github.io/raw/docs/image/mikumikuooeeoo.png)
+  ![mikumikuooeeoo](https://github.com/luoshen19/luoshen19.github.io/raw/docs/image/mikumikuooeeoo.png)
