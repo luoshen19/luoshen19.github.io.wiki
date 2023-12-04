@@ -6,6 +6,6 @@
 
 ## 支线(miku miku oo ee oo)
 
-** 单个主题UI(miku01) -> 静态UI(实现MV中出现的所有主题) -> 动态UI**
+**单个主题UI(miku01) -> 静态UI(实现MV中出现的所有主题) -> 动态UI**
 
 ps: 当前移动端就是miku01的主题(light)
